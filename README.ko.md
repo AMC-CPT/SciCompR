@@ -75,6 +75,16 @@ install.packages(c("evaluate", "mathr", "wnl", "deSolve", "numDeriv", "MASS"))
 **바이트까지 같아야 한다.** 하나라도 달라지면 그것은 진짜 차이이고, 쓰고 있는 R 이나
 패키지 판본이 책과 다르다는 뜻이다.
 
+## 책의 판매처
+
+한글판
+
+| 형식 | ISBN | 판매처 | 다른 판매처 |
+|---|---|---|---|
+| 전자책(PDF) | 979-11-222587-2-1 | [유페이퍼](https://acct.upaper.kr/content/1231125) | [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013940721), [YES24](https://www.yes24.com/product/goods/203929311), [알라딘](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=409131836) |
+| 종이책 | 979-11-222587-3-8 | [부크크](https://bookk.co.kr/bookStore/6aebefdb9bb0a9dca3af5595) | [교보문고](https://product.kyobobook.co.kr/detail/S000222034383), [YES24](https://www.yes24.com/product/goods/200725088) |
+| 양장본 | 979-11-222955-0-4 | [교보문고](https://product.kyobobook.co.kr/detail/S000221982676) |  |
+
 ## 저작권과 라이선스
 
 책 본문의 저작권은 지은이와 출판사에 있고 여기에는 본문이 없다. 이 저장소의

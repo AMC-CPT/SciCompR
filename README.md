@@ -87,6 +87,16 @@ contrast, **must come back byte for byte.** If even one differs, that is a real
 difference, and it means the version of R or of a package you are using is not
 the one the book was frozen with.
 
+## Where to buy the book
+
+The book is in Korean:
+
+| Format | ISBN | Bookstore | Also at |
+|---|---|---|---|
+| E-book (PDF) | 979-11-222587-2-1 | [Upaper](https://acct.upaper.kr/content/1231125) | [Kyobo](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013940721), [YES24](https://www.yes24.com/product/goods/203929311), [Aladin](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=409131836) |
+| Paperback | 979-11-222587-3-8 | [Bookk](https://bookk.co.kr/bookStore/6aebefdb9bb0a9dca3af5595) | [Kyobo](https://product.kyobobook.co.kr/detail/S000222034383), [YES24](https://www.yes24.com/product/goods/200725088) |
+| Hardcover | 979-11-222955-0-4 | [Kyobo Book Centre](https://product.kyobobook.co.kr/detail/S000221982676) |  |
+
 ## Copyright and licence
 
 The copyright in the text of the book belongs to the authors and the publisher,
