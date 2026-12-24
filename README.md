@@ -13,6 +13,8 @@ numbering, the output and the figures are the same in any language, so the code
 can be read and run, and your result compared against the book's, without
 Korean.
 
+**[Proofs in Lean 4](Lean/README.md)** lists the selected equations and theorems by chapter and shows how to check them locally.
+
 ## What is here
 
 This book keeps its R code inside the manuscript, so what is published is what
